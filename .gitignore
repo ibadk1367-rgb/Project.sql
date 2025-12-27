@@ -1,0 +1,17 @@
+*.db
+*.sqlite
+*.sqlite3
+
+*.bak
+*.sql.bak
+dump/
+backup/
+
+.env
+*.log
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
